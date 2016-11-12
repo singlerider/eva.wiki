@@ -5,6 +5,10 @@
 ### Planned Out
 __18 Nov 2016__
 
+* scope determined
+* features identified
+* technologies decided on
+
 ### First Working
 __2 Dec 2016__
 
